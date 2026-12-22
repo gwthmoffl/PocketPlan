@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="en-IN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f8f7fc" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#161020" media="(prefers-color-scheme: dark)" />
+    <meta
+      name="description"
+      content="A calmer way to plan your budget, track everyday spending and make room for your goals."
+    />
+    <title>PocketPlan — Make room for what matters</title>
+    <link rel="icon" type="image/svg+xml" href="./assets/logo.svg" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="PocketPlan home">
+        <img src="./assets/logo.svg" alt="" />
+        <span>PocketPlan</span>
+      </a>
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-label="Open navigation"
+        aria-expanded="false"
+        aria-controls="site-nav"
+      >
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a href="#why-pocketplan">Why PocketPlan</a>
+        <a href="#how-it-works">How it works</a>
+        <a href="#your-data">Your data</a>
+        <a class="button button-small button-dark" href="https://pocketplan-seven.vercel.app/">
+          Open PocketPlan
+          <span aria-hidden="true">↗</span>
+        </a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">
+            <span class="eyebrow-dot"></span>
+            A little more clarity, every day
+          </p>
+          <h1>
+            Make room for
+            <span>what matters.</span>
+          </h1>
+          <p class="hero-description">
+            A simple, thoughtful way to plan your spending, keep an eye on bills and move toward the
+            things you want.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-dark" href="https://pocketplan-seven.vercel.app/">
+              Start with PocketPlan
+              <span aria-hidden="true">↗</span>
+            </a>
+            <a class="text-link" href="#how-it-works">
+              See how it works
+              <span aria-hidden="true">↓</span>
+            </a>
+          </div>
+          <p class="hero-footnote">
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="M10 2.5 16 5v4.4c0 3.8-2.5 6.4-6 8.1-3.5-1.7-6-4.3-6-8.1V5l6-2.5Z" />
+              <path d="m7.5 9.8 1.7 1.7 3.5-3.6" />
+            </svg>
+            Your budget stays yours. No bank connection required.
+          </p>
+        </div>
+
+        <div class="hero-visual" aria-label="Illustration of a monthly budget and savings goal">
+          <div class="sun-shape"></div>
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="visual-card balance-card">
+            <div class="visual-card-top">
+              <span class="visual-icon visual-icon-lilac" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M4 7.5h15.5A1.5 1.5 0 0 1 21 9v9.5H5.5A1.5 1.5 0 0 1 4 17V7.5Z" />
+                  <path d="M4 8V6.5A1.5 1.5 0 0 1 5.5 5H19M15 13h3" />
+                  <circle cx="15" cy="13" r=".5" />
+                </svg>
+              </span>
+              <span class="tiny-label">A SAMPLE OVERVIEW</span>
+              <span class="more-dots" aria-hidden="true">•••</span>
+            </div>
+            <p class="card-caption">Available this month</p>
+            <p class="balance-number">
+              ₹24,680
+              <span>.00</span>
+            </p>
+            <div class="chart-wrap" aria-hidden="true">
+              <div class="chart-grid"></div>
+              <svg class="chart-line" viewBox="0 0 360 94" preserveAspectRatio="none">
+                <defs>
+                  <linearGradient id="chartFill" x1="180" y1="0" x2="180" y2="94">
+                    <stop stop-color="#b6a7ef" stop-opacity=".42" />
+                    <stop offset="1" stop-color="#b6a7ef" stop-opacity="0" />
+                  </linearGradient>
+                </defs>
+                <path
+                  d="M0 70C25 70 28 56 54 61S87 73 112 56 143 43 165 51 203 32 228 38 257 51 281 31 319 26 360 8V94H0V70Z"
+                  fill="url(#chartFill)"
+                />
+                <path
+                  d="M0 70C25 70 28 56 54 61S87 73 112 56 143 43 165 51 203 32 228 38 257 51 281 31 319 26 360 8"
+                />
+              </svg>
+            </div>
+            <div class="chart-labels">
+              <span>WEEK 1</span>
+              <span>WEEK 2</span>
+              <span>WEEK 3</span>
+              <span>WEEK 4</span>
+            </div>
+          </div>
+
+          <div class="visual-card goal-card">
+            <div class="goal-heading">
+              <span class="visual-icon visual-icon-peach" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <circle cx="12" cy="12" r="8.5" />
+                  <circle cx="12" cy="12" r="4.5" />
+                  <path d="m12 12 7-7m-3 0h3v3" />
+                </svg>
+              </span>
+              <div>
+                <p class="card-caption">A goal in sight</p>
+                <strong>Weekend away</strong>
+              </div>
+            </div>
+            <div class="goal-progress"><span></span></div>
+            <div class="goal-totals">
+              <span>₹18,000 saved</span>
+              <span>60%</span>
+            </div>
+          </div>
+          <div class="float-sticker">
+            <span aria-hidden="true">✳</span>
+            Small steps add up
+          </div>
+          <p class="illustration-note">Illustration only</p>
+        </div>
+      </section>
+
+      <section class="ticker" aria-label="PocketPlan features">
+        <span>Track everyday spending</span>
+        <i aria-hidden="true">✳</i>
+        <span>Plan bills and budgets</span>
+        <i aria-hidden="true">✳</i>
+        <span>Keep savings goals close</span>
+        <i aria-hidden="true">✳</i>
+        <span>Review monthly insights</span>
+      </section>
+
+      <section class="features section-wrap" id="why-pocketplan">
+        <div class="section-intro">
+          <p class="eyebrow">Your money tools, together</p>
+          <h2>
+            A clearer view of your money,
+            <em>one step at a time.</em>
+          </h2>
+          <p>
+            From everyday entries to longer-term goals, keep the details that matter in one
+            straightforward place.
+          </p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card feature-lilac">
+            <span class="feature-number">01</span>
+            <span class="feature-symbol" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M7 3h7l4 4v14H7z" />
+                <path d="M14 3v5h5m-9 5h5m-5 4h5" />
+              </svg>
+            </span>
+            <h3>Track income and expenses</h3>
+            <p>
+              Log transactions by category and payment method, then revisit your activity anytime.
+            </p>
+          </article>
+          <article class="feature-card feature-peach">
+            <span class="feature-number">02</span>
+            <span class="feature-symbol" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <circle cx="12" cy="12" r="9" />
+                <path d="M12 7v5l3 2" />
+              </svg>
+            </span>
+            <h3>Set category budgets</h3>
+            <p>Choose monthly limits and see how your spending compares with the plan you set.</p>
+          </article>
+          <article class="feature-card feature-green">
+            <span class="feature-number">03</span>
+            <span class="feature-symbol" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <circle cx="12" cy="12" r="9" />
+                <circle cx="12" cy="12" r="5" />
+                <circle cx="12" cy="12" r="1" />
+              </svg>
+            </span>
+            <h3>Build toward savings goals</h3>
+            <p>Set a target, record what you have saved, and follow your progress over time.</p>
+          </article>
+          <article class="feature-card feature-lilac">
+            <span class="feature-number">04</span>
+            <span class="feature-symbol" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <rect x="3" y="5" width="18" height="16" rx="2" />
+                <path d="M7 3v4m10-4v4M3 10h18m-13 4h3m-3 3h7" />
+              </svg>
+            </span>
+            <h3>Plan upcoming bills</h3>
+            <p>
+              Keep monthly payments and due dates together, and record payments as you make them.
+            </p>
+          </article>
+          <article class="feature-card feature-peach">
+            <span class="feature-number">05</span>
+            <span class="feature-symbol" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M4 20V11m5 9V5m5 15v-7m5 7V3" />
+                <path d="M2 20h20" />
+              </svg>
+            </span>
+            <h3>Understand monthly patterns</h3>
+            <p>Use spending insights and category breakdowns to see where your money is going.</p>
+          </article>
+          <article class="feature-card feature-green">
+            <span class="feature-number">06</span>
+            <span class="feature-symbol" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M12 3v12m-5-5 5 5 5-5M4 20h16" />
+              </svg>
+            </span>
+            <h3>Take your records with you</h3>
+            <p>Export a backup or download transaction details as a CSV when you need a copy.</p>
+          </article>
+          <article class="feature-card feature-peach">
+            <span class="feature-number">07</span>
+            <span class="feature-symbol" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <rect x="3" y="3" width="8" height="8" rx="2" />
+                <rect x="13" y="13" width="8" height="8" rx="2" />
+                <path d="M17 3v6m-3-3h6" />
+              </svg>
+            </span>
+            <h3>Make categories your own</h3>
+            <p>Create categories that fit your life and keep your spending organized your way.</p>
+          </article>
+          <article class="feature-card feature-lilac">
+            <span class="feature-number">08</span>
+            <span class="feature-symbol" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <rect x="3" y="3" width="8" height="8" rx="2" />
+                <rect x="13" y="3" width="8" height="5" rx="2" />
+                <rect x="13" y="10" width="8" height="11" rx="2" />
+                <rect x="3" y="13" width="8" height="8" rx="2" />
+              </svg>
+            </span>
+            <h3>See your month at a glance</h3>
+            <p>Bring your available balance, recent activity and plans into one overview.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="insights-showcase" aria-labelledby="insights-title">
+        <div class="showcase-inner section-wrap">
+          <div class="showcase-copy">
+            <p class="eyebrow">From entries to insight</p>
+            <h2 id="insights-title">Notice the little things adding up.</h2>
+            <p>
+              Explore monthly income, expenses and category breakdowns in a clear visual summary.
+              Your records stay in your browser on this device.
+            </p>
+            <a class="text-link" href="https://pocketplan-seven.vercel.app/">
+              Explore PocketPlan
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+          <img
+            class="insights-art"
+            src="./assets/insights-illustration.svg"
+            alt="Illustration of monthly spending insights with a chart and category totals"
+            width="560"
+            height="380"
+          />
+        </div>
+      </section>
+
+      <section class="how-section" id="how-it-works">
+        <div class="how-inner section-wrap">
+          <div class="how-copy">
+            <p class="eyebrow">A fresh start, made simple</p>
+            <h2>Your money, your pace.</h2>
+            <p class="section-description">
+              Start with a sample plan, make it your own, and check in whenever life changes.
+              There’s no perfect way to budget—just a clearer next step.
+            </p>
+            <a class="button button-dark" href="https://pocketplan-seven.vercel.app/">
+              Take a look inside
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+          <div class="steps">
+            <article class="step">
+              <span class="step-icon" aria-hidden="true">1</span>
+              <div>
+                <h3>Start where you are</h3>
+                <p>Open your workspace and explore the example plan or begin fresh.</p>
+              </div>
+            </article>
+            <article class="step">
+              <span class="step-icon" aria-hidden="true">2</span>
+              <div>
+                <h3>Shape your month</h3>
+                <p>Add transactions, budgets, goals and bills as you go.</p>
+              </div>
+            </article>
+            <article class="step">
+              <span class="step-icon" aria-hidden="true">3</span>
+              <div>
+                <h3>See your progress</h3>
+                <p>Use your overview to make your next money decision with more clarity.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="privacy-section section-wrap" id="your-data">
+        <div class="privacy-mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64" fill="none">
+            <path d="M32 6 52 14v15c0 14-8.5 23.5-20 29-11.5-5.5-20-15-20-29V14L32 6Z" />
+            <path d="m23 32 6 6 13-14" />
+          </svg>
+        </div>
+        <div class="privacy-copy">
+          <p class="eyebrow">A note about your data</p>
+          <h2>Your plans stay close to home.</h2>
+          <p>
+            PocketPlan stores budgeting records in your browser on this device. It doesn’t connect
+            to your bank or move money. Export a backup if you want to keep a copy elsewhere.
+          </p>
+        </div>
+        <a class="privacy-link" href="https://pocketplan-seven.vercel.app/">
+          Explore PocketPlan
+          <span aria-hidden="true">↗</span>
+        </a>
+      </section>
+
+      <section class="closing-cta">
+        <div class="closing-pattern" aria-hidden="true"></div>
+        <p class="eyebrow">Your next step can be a small one</p>
+        <h2>Make a little more space for what matters.</h2>
+        <a class="button button-light" href="https://pocketplan-seven.vercel.app/">
+          Open PocketPlan
+          <span aria-hidden="true">↗</span>
+        </a>
+        <p class="cta-note">Free to explore. No bank connection needed.</p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand" href="#" aria-label="PocketPlan home">
+        <img src="./assets/logo.svg" alt="" />
+        <span>PocketPlan</span>
+      </a>
+      <p>Simple plans for everyday money.</p>
+      <p class="footer-disclaimer">
+        PocketPlan is a budgeting tool. It does not provide financial advice or make payments.
+      </p>
+    </footer>
+    <script src="./script.js" defer></script>
+  </body>
+</html>
