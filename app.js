@@ -104,7 +104,7 @@ function sample() {
   ];
   return {
     version: 1,
-    name: 'Aarav',
+    name: 'Gwthm',
     currency: 'INR',
     opening: 0,
     example: true,
@@ -174,7 +174,9 @@ function loadData(storageKey) {
   try {
     let saved = localStorage.getItem(storageKey),
       old = storageKey === key ? localStorage.getItem('finwise-local-v1') : null;
-    return saved ? JSON.parse(saved) : old ? migrate(JSON.parse(old)) : sample();
+    let loaded = saved ? JSON.parse(saved) : old ? migrate(JSON.parse(old)) : sample();
+    if (loaded.example && loaded.name === 'Aarav') loaded.name = 'Gwthm';
+    return loaded;
   } catch {
     return sample();
   }
@@ -410,7 +412,7 @@ function home() {
     available = data.opening + net(data.transactions);
   let budget = data.budgets.reduce((a, b) => a + b.limit, 0),
     used = data.budgets.reduce((a, b) => a + spent(b.category), 0);
-  let greeting = data.name ? `Hi, ${esc(data.name)}` : 'Welcome back';
+  let greeting = data.name ? `Hi ${esc(data.name)}` : 'Welcome back';
   return (
     head(
       'Personal workspace',
