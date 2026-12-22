@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en-IN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="theme-color" content="#ffffff" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <title>PocketPlan — A budget that's always with you.</title>
+    <link rel="icon" type="image/svg+xml" href="./assets/logo.svg" />
+    <link rel="apple-touch-icon" href="./assets/icon-192.png" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="stylesheet" href="./style.css?v=5" />
+  </head>
+  <body>
+    <div id="splash" class="splash" aria-label="PocketPlan opening screen">
+      <div class="splash-orbit"></div>
+      <div class="splash-logo"><img src="./assets/logo.svg" alt="" /></div>
+      <div class="splash-name">PocketPlan</div>
+      <div class="splash-tagline">A budget that's always with you.</div>
+      <div class="splash-dots" aria-hidden="true">
+        <i></i>
+        <i></i>
+        <i></i>
+      </div>
+      <button id="skipSplash" class="skip">Skip introduction</button>
+    </div>
+    <div id="app"></div>
+    <dialog id="dialog"><div id="dialogContent"></div></dialog>
+    <div id="toast" class="toast" role="status" hidden></div>
+    <script type="module" src="./app.js?v=5"></script>
+  </body>
+</html>

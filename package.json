@@ -1,0 +1,22 @@
+{
+  "name": "pocketplan",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PocketPlan personal budgeting web app",
+  "scripts": {
+    "start": "node serve.cjs",
+    "dev": "vite --host 0.0.0.0 --port 8080 --strictPort",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0 --port 8080 --strictPort",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "devDependencies": {
+    "prettier": "3.10.3",
+    "vite": "^8.4.5"
+  },
+  "dependencies": {
+    "@neon/auth": "^0.9.0",
+    "@neon/config": "^1.18.2"
+  }
+}

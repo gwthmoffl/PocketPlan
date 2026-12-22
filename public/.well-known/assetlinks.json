@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.pocketplan.app",
+      "sha256_cert_fingerprints": [
+        "75:1A:F2:71:30:9B:A0:5B:AD:5A:B9:2B:6C:0C:E0:44:06:00:E7:22:7B:64:1A:9A:58:0E:C6:17:19:21:BC:23"
+      ]
+    }
+  }
+]
