@@ -104,7 +104,7 @@ function sample() {
   ];
   return {
     version: 1,
-    name: 'Gwthm',
+    name: 'Aarav',
     currency: 'INR',
     opening: 0,
     example: true,
