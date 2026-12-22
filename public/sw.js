@@ -1,4 +1,4 @@
-const CACHE = 'pocketplan-v5';
+const CACHE = 'pocketplan-v6';
 const FILES = [
   './',
   './index.html',
@@ -8,10 +8,17 @@ const FILES = [
 ];
 self.addEventListener('install', (e) => {
   e.waitUntil(
-    caches
-      .open(CACHE)
-      .then((c) => c.addAll(FILES))
-      .then(() => self.skipWaiting()),
+    (async () => {
+      const cache = await caches.open(CACHE);
+      await cache.addAll(FILES);
+      const response = await cache.match('./index.html');
+      const html = await response.text();
+      const assets = [...html.matchAll(/(?:src|href)="([^"]+\.(?:js|css)(?:\?[^"]*)?)"/g)]
+        .map((match) => match[1])
+        .filter((path) => new URL(path, self.location.href).origin === self.location.origin);
+      await cache.addAll([...new Set(assets)]);
+      await self.skipWaiting();
+    })(),
   );
 });
 self.addEventListener('activate', (e) => {
@@ -31,7 +38,17 @@ self.addEventListener('activate', (e) => {
 self.addEventListener('fetch', (e) => {
   if (e.request.method !== 'GET' || new URL(e.request.url).origin !== self.location.origin) return;
   if (e.request.mode === 'navigate') {
-    e.respondWith(fetch(e.request).catch(() => caches.match('./index.html')));
+    e.respondWith(
+      fetch(e.request)
+        .then(async (response) => {
+          if (response.ok) {
+            const cache = await caches.open(CACHE);
+            await cache.put('./index.html', response.clone());
+          }
+          return response;
+        })
+        .catch(() => caches.match('./index.html')),
+    );
     return;
   }
   e.respondWith(
